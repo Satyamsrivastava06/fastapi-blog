@@ -15,39 +15,39 @@ POPULATE_IMAGES_DIR = Path("populate_images")
 USERS = [
     {
         "username": "Satyam srivastava",
-        "email": "Satyam@gmail.com",
+        "email": "satyam@gmail.com",
         "password": "Lsrivastava@2003",
-        "image": "satyam.png",
-    },
-    {
-        "username": "Shivam srivastava",
-        "email": "Shivam@gmail.com",
-        "password": "Mrigank@2003",
-        "image": "shivam.png",
-    },
-    {
-        "username": "Amrit srivastava",
-        "email": "Amrit@gmail.com",
-        "password": "Amrit@2003",
-        "image": "amrit.png",
-    },
-    {
-        "username": "Shyam",
-        "email": "Shyam@gmail.com",
-        "password": "Shyam@2003",
-        "image": "shyam.png",
-    },
-    {
-        "username": "Ram",
-        "email": "Ram@gmail.com",
-        "password": "Ram@2003",
-        "image": "ram.png",
+        "image": "user_1.png",
     },
     {
         "username": "Rahul",
-        "email": "Rahul@gmail.com",
+        "email": "rahul@gmail.com",
         "password": "Rahul@2003",
-        "image": "rahul.png",
+        # No image - uses default
+    },
+    {
+        "username": "Ram",
+        "email": "ram@gmail.com",
+        "password": "Ram@2003",
+        "image": "willow.png",
+    },
+    {
+        "username": "Shyam",
+        "email": "shyam@gmail.com",
+        "password": "Shyam@2003",
+        "image": "farmdogs.png",
+    },
+    {
+        "username": "Amrit",
+        "email": "amrit@gmail.com.com",
+        "password": "Lsrivastava@2003",
+        "image": "poppy.png",
+    },
+    {
+        "username": "Shivam",
+        "email": "shivam@gmail.com",
+        "password": "Lsrivastava@2003",
+        "image": "bronx.png",
     },
 ]
 
@@ -57,7 +57,7 @@ POSTS = [
         "content": "FastAPI has completely changed how I build APIs. The automatic documentation, type hints, and async support make development so much faster. Plus, the performance is incredible!",
     },
     {
-        "title": "Satyam srivastava Has the Best YouTube Tutorials!",
+        "title": "Satyam Has the Best YouTube Tutorials!",
         "content": "This was written by a viewer and definitely not by me... I mean him. Totally not written by him, but by me... a real viewer. Seriously, check out his channel for amazing Python content.",
     },
     {
@@ -65,7 +65,7 @@ POSTS = [
         "content": "I've been struggling with async programming for months, but FastAPI's approach finally made it click. Using 'async def' for endpoints and 'await' for database calls just makes sense.",
     },
     {
-        "title": "Satyam? I Barely Know Him!",
+        "title": "Satyam? I Barely Know Her!",
         "content": "Is anyone actually reading these blog posts? Do they really need to say anything? I can keep going all day. At least AI can... Claude, keep going, please.",
     },
     {

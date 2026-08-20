@@ -57,7 +57,8 @@ class PostResponse(PostBase):
     date_posted: datetime
     author: UserPublic
 
-class paginatedPostResponse(BaseModel):
+
+class PaginatedPostsResponse(BaseModel):
     posts: list[PostResponse]
     total: int
     skip: int
